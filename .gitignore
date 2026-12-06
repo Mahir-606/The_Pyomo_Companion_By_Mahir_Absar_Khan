@@ -4,4 +4,6 @@ __pycache__/
 .DS_Store
 # files produced by running examples or building the book
 *.png
+!assets/*.png
+!docs/*.png
 source/build/

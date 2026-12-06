@@ -1,5 +1,7 @@
 # The Pyomo Companion
 
+![The Pyomo Companion by Mahir Absar Khan](assets/social-preview.png)
+
 **Optimization modeling in Python, from first model to research code**
 
 by **Mahir Absar Khan**
