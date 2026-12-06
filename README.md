@@ -8,10 +8,12 @@ by **Mahir Absar Khan**
 
 ## Read the book
 
+**Read online:** https://mahir-606.github.io/The_Pyomo_Companion_By_Mahir_Absar_Khan/
+
 | Edition | File | Notes |
 |---|---|---|
 | PDF | [`book/The-Pyomo-Companion.pdf`](book/The-Pyomo-Companion.pdf) | 246 A4 pages, clickable contents, bookmarks |
-| Web | [`book/The-Pyomo-Companion.html`](book/The-Pyomo-Companion.html) | Download and open in a browser: search, copy-code buttons, explanations beside each line |
+| Web (read online) | **[https://mahir-606.github.io/The_Pyomo_Companion_By_Mahir_Absar_Khan/](https://mahir-606.github.io/The_Pyomo_Companion_By_Mahir_Absar_Khan/)** | Search, copy-code buttons, explanations beside each line; source in [`docs/index.html`](docs/index.html) |
 
 ## What is inside
 

@@ -3,7 +3,7 @@
 **The Pyomo Companion: Optimization Modeling in Python, from First Model to Research Code**
 Copyright © 2026 Mahir Absar Khan. All rights reserved.
 
-This notice covers the book's text, figures and design: the PDF edition (`book/The-Pyomo-Companion.pdf`), the HTML edition (`book/The-Pyomo-Companion.html`) and the chapter text in `source/chapters/` and `source/examples/`.
+This notice covers the book's text, figures and design: the PDF edition (`book/The-Pyomo-Companion.pdf`), the HTML edition (`docs/index.html`, published at https://mahir-606.github.io/The_Pyomo_Companion_By_Mahir_Absar_Khan/) and the chapter text in `source/chapters/` and `source/examples/`.
 
 ## You may
 
