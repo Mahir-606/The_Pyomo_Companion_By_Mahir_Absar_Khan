@@ -1,0 +1,4 @@
+Supplier A:   1500 t   cost $  120,000   avg $  80.0/t
+Supplier B:      0 t   cost $        0   avg $   0.0/t
+Total cost: $120,000
+Naive 50/50 split would cost $145,500

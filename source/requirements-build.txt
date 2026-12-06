@@ -1,0 +1,6 @@
+# Build the HTML and PDF editions of the book
+-r ../requirements.txt
+markdown
+pygments
+playwright
+pypdf

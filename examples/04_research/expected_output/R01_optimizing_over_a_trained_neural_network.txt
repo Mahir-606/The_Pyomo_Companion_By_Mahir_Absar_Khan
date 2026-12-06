@@ -1,0 +1,6 @@
+Test R² of the surrogate: 0.989
+MILP status: optimal, free binaries: 46
+Optimal settings x* = (-0.094, 1.573)
+Network prediction at x*: MILP 8.427 | sklearn 8.427
+True yield at x*: 8.046
+True optimum (grid): 8.106 at (-0.010, 1.580)

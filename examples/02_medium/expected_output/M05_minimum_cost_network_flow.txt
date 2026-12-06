@@ -1,0 +1,9 @@
+Minimum cost: 470.0
+  P1 -> H1:   50  (at capacity)
+  P1 -> H2:   10
+  P2 -> H2:   40  (at capacity)
+  H1 -> C1:   30
+  H1 -> C2:   10
+  H2 -> C2:   30  (at capacity)
+  H2 -> C3:   30
+  H1 -> H2:   10

@@ -1,0 +1,6 @@
+[    0.00] Initializing mpi-sppy
+[    0.00] Initializing SPBase
+Stochastic plan: {'wheat': 170, 'corn': 80, 'beets': 250}  expected profit = 108,390
+Mean-value plan: {'wheat': 120, 'corn': 80, 'beets': 300}
+WS = 115,406   RP = 108,390   EEV = 107,240   (expected profits)
+EVPI = RP − WS = 7,016    VSS = EEV − RP = 1,150

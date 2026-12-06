@@ -1,0 +1,4 @@
+Status: optimal
+r = 4.3013 cm,  h = 8.6025 cm
+area = 348.73 cm²
+calculus check: r* = 4.3013,  h* = 8.6025

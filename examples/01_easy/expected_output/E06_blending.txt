@@ -1,0 +1,5 @@
+Cost of 1000 kg: $442.98
+  Corn           438.6 kg  (43.9%)
+  SoybeanMeal    263.2 kg  (26.3%)
+  WheatBran      298.2 kg  (29.8%)
+  protein = 20.0%, fibre = 6.0%

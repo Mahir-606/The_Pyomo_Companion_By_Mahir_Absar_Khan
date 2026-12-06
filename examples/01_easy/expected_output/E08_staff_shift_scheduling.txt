@@ -1,0 +1,7 @@
+Total staff: 26
+  period 1: start  0, on duty    4, need 4
+  period 2: start 10, on duty   10, need 8
+  period 3: start  0, on duty   10, need 10
+  period 4: start 12, on duty   12, need 7
+  period 5: start  0, on duty   12, need 12
+  period 6: start  4, on duty    4, need 4

@@ -1,0 +1,2 @@
+Buy: GPU, Sensor, Laptop, Printer, Drone, Camera
+Total value = 29,  spent = $10,000 of $10,000

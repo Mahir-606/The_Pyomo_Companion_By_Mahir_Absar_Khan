@@ -1,0 +1,6 @@
+Total cost: $19,400
+Month  Produce  Inventory  Cost
+Jan        350        100     3700
+Feb        400        150     4700
+Mar        400        100     5400
+Apr        400          0     5600

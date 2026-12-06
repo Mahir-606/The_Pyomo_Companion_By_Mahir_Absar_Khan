@@ -1,0 +1,5 @@
+Total hours: 13.0
+  Asha   -> Paint     (2 h)
+  Bilal  -> Weld      (6 h)
+  Chen   -> Assemble  (1 h)
+  Dina   -> Inspect   (4 h)

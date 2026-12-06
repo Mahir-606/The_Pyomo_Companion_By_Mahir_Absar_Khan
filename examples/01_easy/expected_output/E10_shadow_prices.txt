@@ -1,0 +1,8 @@
+Profit = $297.14
+  bread    batches =  17.14   reduced cost =   0.00
+  cake     batches =  11.43   reduced cost =   0.00
+  cookies  batches =   0.00   reduced cost =  -0.43
+  flour  shadow price =  0.29   unused =   0.00
+  sugar  shadow price =  0.00   unused =  17.14
+  oven   shadow price =  6.57   unused =   0.00
+With 41 oven hours, profit = $303.71

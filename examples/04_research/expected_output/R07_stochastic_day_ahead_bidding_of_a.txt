@@ -1,0 +1,7 @@
+Perfect-information profit (avg): 52,449 EUR
+       scenarios  total bid MWh  avg profit EUR gap to perfect
+  point forecast           1246           46511         -11.3%
+ historical (10)           1487           39590         -24.5%
+ conditional (3)           1312           45101         -14.0%
+conditional (10)           1397           46334         -11.7%
+conditional (50)           1398           46852         -10.7%

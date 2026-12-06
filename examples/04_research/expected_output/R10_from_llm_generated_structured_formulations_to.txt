@@ -1,0 +1,9 @@
+ERROR: Rule failed when generating expression for Constraint capacity with
+index oven: AttributeError: 'ConcreteModel' object has no attribute 'cap'
+ERROR: Constructing component 'capacity' from data=None failed:
+        AttributeError: 'ConcreteModel' object has no attribute 'cap'
+Attempt 1 failed with AttributeError: 'ConcreteModel' object has no attribute 'cap'
+Attempt 2: built and solved. Profit = 310.00
+  plan: {'bread': 10.0, 'cake': 35.0, 'pie': 0.0}
+  constraint check: all satisfied
+  components: ['P', 'R', 'profit', 'use', 'avail', 'x', 'obj', 'capacity', 'min_bread']

@@ -1,0 +1,5 @@
+Status: optimal | total cost: 12017.1
+  Site 0: serves customers [5, 6], load 68/180
+  Site 1: serves customers [2, 3], load 79/160
+  Site 3: serves customers [1, 4], load 82/170
+  Site 4: serves customers [0, 7, 8, 9], load 117/160

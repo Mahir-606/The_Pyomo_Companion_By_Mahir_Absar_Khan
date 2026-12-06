@@ -1,0 +1,12 @@
+Stochastic solution: K = 250, expected profit = 11,150
+  s1: demand 150  in-house  150  outsourced    0
+  s2: demand 200  in-house  200  outsourced    0
+  s3: demand 250  in-house  250  outsourced    0
+  s4: demand 400  in-house  250  outsourced  150
+  s5: demand 600  in-house  250  outsourced  350
+EV plan: K = 320 (plans for mean demand 320)
+RP  (stochastic)        =    11,150
+EEV (mean-value plan)   =    10,800
+WS  (perfect foresight) =    14,400
+VSS  = RP − EEV = 350   ← value of modeling uncertainty
+EVPI = WS − RP  = 3,250   ← most you should pay for a perfect forecast

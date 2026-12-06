@@ -1,0 +1,3 @@
+Two-stage linear regression : test regret  3.80%
+SPO+ (same linear model)    : test regret  2.52%
+LP solves performed by the SPO+ loop: 2000

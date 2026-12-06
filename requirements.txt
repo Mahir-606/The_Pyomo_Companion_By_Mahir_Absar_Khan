@@ -1,0 +1,10 @@
+# Run the example programs
+pyomo>=6.11
+highspy
+numpy
+pandas
+matplotlib
+scikit-learn
+mpi-sppy
+# Nonlinear solvers (Ipopt, Bonmin, Couenne) are not pip packages:
+# see README.md for conda-forge or IDAES install instructions.

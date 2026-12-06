@@ -1,0 +1,5 @@
+            intercept a   slope b
+truth            2.000     0.500
+least squares     1.638     0.616
+least abs dev     1.615     0.541
+numpy polyfit     1.638     0.616   (should match least squares)

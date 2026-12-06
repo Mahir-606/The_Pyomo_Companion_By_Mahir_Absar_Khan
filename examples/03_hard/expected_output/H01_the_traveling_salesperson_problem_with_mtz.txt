@@ -1,0 +1,3 @@
+Tour: 0 → 3 → 1 → 6 → 4 → 9 → 8 → 5 → 2 → 7 → 0
+MILP length: 312.17
+Brute force: 312.17  (match: True)

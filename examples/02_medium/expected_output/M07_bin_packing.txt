@@ -1,0 +1,7 @@
+Status: optimal; trucks used: 6 (lower bound 6)
+  truck 0: [18, 77]  → 95 kg
+  truck 1: [63, 25, 12]  → 100 kg
+  truck 2: [29, 66]  → 95 kg
+  truck 3: [58, 38]  → 96 kg
+  truck 4: [51, 46]  → 97 kg
+  truck 5: [42, 34, 21]  → 97 kg

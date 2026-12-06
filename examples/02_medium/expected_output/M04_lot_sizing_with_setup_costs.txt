@@ -1,0 +1,11 @@
+Total cost: $2,540
+Week  Setup  Produce  Demand  Inventory
+   1      1      260      80        180
+   2      0        0     120         60
+   3      0        0      60          0
+   4      1      280     150        130
+   5      0        0      90         40
+   6      0        0      40          0
+   7      1      280     170        110
+   8      0        0     110          0
+Machine runs 3 of 8 weeks.

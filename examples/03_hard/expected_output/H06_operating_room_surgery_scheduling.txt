@@ -1,0 +1,8 @@
+Objective: 720
+  Day 1 OR1:  6.0 h  OT 0.0  | S03(Kim,4.0h), S09(Diaz,2.0h)
+  Day 1 OR2:  5.5 h  OT 0.0  | S01(Rao,3.5h), S02(Rao,2.0h)
+  Day 2 OR1:  5.0 h  OT 0.0  | S06(Lee,5.0h)
+  Day 2 OR2:  6.0 h  OT 0.0  | S04(Kim,1.5h), S10(Rao,4.5h)
+  Day 3 OR1:  6.0 h  OT 0.0  | S07(Lee,2.5h), S11(Lee,3.5h)
+  Day 3 OR2:  6.0 h  OT 0.0  | S05(Kim,3.0h), S08(Diaz,3.0h)
+Deferred: ['S12 (low)']

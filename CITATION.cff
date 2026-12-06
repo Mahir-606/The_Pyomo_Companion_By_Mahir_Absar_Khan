@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this book or its code, please cite it as below."
+title: "The Pyomo Companion: Optimization Modeling in Python, from First Model to Research Code"
+type: book
+authors:
+  - family-names: Khan
+    given-names: Mahir Absar
+year: 2026
+url: "https://github.com/Mahir-606/The_Pyomo_Companion_By_Mahir_Absar_Khan"
+repository-code: "https://github.com/Mahir-606/The_Pyomo_Companion_By_Mahir_Absar_Khan"
+license: MIT

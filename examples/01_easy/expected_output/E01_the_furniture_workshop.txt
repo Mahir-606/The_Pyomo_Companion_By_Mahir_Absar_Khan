@@ -1,0 +1,4 @@
+Solver status : optimal
+Tables (x)    : 30.0
+Chairs (y)    : 40.0
+Max profit $  : 4100.0

@@ -1,0 +1,5 @@
+Survey: 65% accepted; logistic model training accuracy 72%
+                    plan  $/day P(accept) model P(accept) true  maize  rice  sorghum  beans  lentils  oil  sugar  milk
+               cost only  0.207              0%             0%      0     0      566      0        0   23      0     0
+               + learned  0.222             70%             8%    473     0       90      0        0   18      0     0
++ learned + trust region  0.303             70%            69%    322    69       49     39       36   24     17     7

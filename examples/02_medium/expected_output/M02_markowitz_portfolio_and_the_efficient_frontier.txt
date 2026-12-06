@@ -1,0 +1,8 @@
+Minimum-risk portfolio for an 8% target:
+  Bonds      27.1%
+  BlueChip   17.8%
+  Tech       21.5%
+  EmergMkt   16.9%
+  Gold       16.7%
+  volatility = 11.35%
+Frontier points computed: 18

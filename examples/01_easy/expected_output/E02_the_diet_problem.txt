@@ -1,0 +1,7 @@
+Minimum daily cost: $2.79
+  Milk    : 1.94 servings
+  Rice    : 3.47 servings
+  Lentils : 4.59 servings
+  kcal    :  2000.0  (need ≥ 2000)
+  protein :   112.0  (need ≥ 55)
+  calcium :   800.0  (need ≥ 800)

@@ -1,0 +1,6 @@
+SSE = 2.166
+θ₁ (asymptote) = 19.1426,  θ₂ (rate) = 0.5311
+  95% CI asymptote: [16.516, 23.850]
+  95% CI rate     : [0.235, 1.069]
+Degenerate bootstrap fits (rate > 3 or negative asymptote): 7 of 200
+Rank (Spearman) correlation θ₁–θ₂: -0.74

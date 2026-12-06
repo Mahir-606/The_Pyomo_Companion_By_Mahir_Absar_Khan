@@ -1,0 +1,7 @@
+Total cost: $15,795
+Open DCs: ['D1', 'D2']
+cust   K1   K2   K3   K4   K5
+dc                           
+D1    200  130    0    0  270
+D2      0  170  250  180    0
+D3      0    0    0    0    0

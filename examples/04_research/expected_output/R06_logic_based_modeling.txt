@@ -1,0 +1,4 @@
+reformulation   vars  cons  LP bound  MILP L  time s
+gdp.bigm          73    81      6.00   10.00    0.19
+gdp.hull         253   321      6.12   10.00    0.51
+Area lower bound: 9.30

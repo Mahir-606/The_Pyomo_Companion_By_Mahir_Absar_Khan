@@ -1,0 +1,10 @@
+     Mon Tue Wed Thu Fri Sat Sun  Total
+Ana    D   ·   D   N   E   ·   ·      4
+Ben    ·   ·   ·   D   D   E   D      4
+Cara   N   E   ·   ·   D   E   N      5
+Dev    ·   D   E   ·   ·   D   E      4
+Eli    ·   N   E   E   N   ·   E      5
+Fay    E   D   ·   D   E   N   ·      5
+Gus    D   ·   D   E   ·   ·   ·      3
+Hana   E   E   N   ·   ·   D   D      5
+Penalty: 7.0 | requests broken: none

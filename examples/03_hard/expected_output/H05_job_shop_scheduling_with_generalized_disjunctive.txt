@@ -1,0 +1,16 @@
+Makespan: 11.0 hours
+  J2 op1 on M1:  0.0 →  2.0
+  J3 op1 on M2:  0.0 →  4.0
+  J1 op1 on M1:  2.0 →  5.0
+  J2 op2 on M3:  2.0 →  3.0
+  J3 op2 on M3:  4.0 →  7.0
+  J1 op2 on M2:  5.0 →  7.0
+  J2 op3 on M2:  7.0 → 11.0
+  J1 op3 on M3:  9.0 → 11.0
+  on M1: J2 op1 before J1 op1
+  on M2: J1 op2 before J2 op3
+  on M2: J3 op1 before J1 op2
+  on M3: J2 op2 before J1 op3
+  on M3: J3 op2 before J1 op3
+  on M3: J2 op2 before J3 op2
+  on M2: J3 op1 before J2 op3

@@ -1,0 +1,9 @@
+Status: optimal
+Minimum cost: 10700.0
+Shipments (only non-zero):
+  W1 -> S2:     50 units  @ $6
+  W1 -> S3:    250 units  @ $10
+  W2 -> S1:    250 units  @ $9
+  W2 -> S3:    150 units  @ $13
+  W3 -> S2:    300 units  @ $9
+  W3 -> S4:    200 units  @ $5

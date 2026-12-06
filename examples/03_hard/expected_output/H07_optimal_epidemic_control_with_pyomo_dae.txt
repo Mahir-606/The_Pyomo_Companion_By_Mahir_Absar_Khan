@@ -1,0 +1,2 @@
+no control      status=optimal  peak infected=34.4% on day 17  cost J=9.89  final S=0.05
+optimal control status=optimal  peak infected=15.5% on day 13  cost J=4.44  final S=0.04
